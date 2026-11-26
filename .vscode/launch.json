@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://import { test, expect, request } from '@playwright/test';",
+            "request": "launch",
+            "url": "http://import { test, expect, request } from '@playwright/test';"
+        }
+    ]
+}

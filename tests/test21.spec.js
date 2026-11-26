@@ -1,0 +1,1 @@
+"const https=require('https'); const url='https://rahulshettyacademy.com/api/ecom/products'; https.get(url,res=>{ console.log('status',res.statusCode); let data=''; res.on('data',chunk=>data+=chunk); res.on('end',()=>{ console.log('body',data.slice(0,200)); }); }).on('error',e=>{ console.error('error',e.message); });"
